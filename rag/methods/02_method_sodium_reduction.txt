@@ -1,0 +1,65 @@
+# Sodium and Salt Reduction Method
+
+method_id: METHOD_SODIUM_REDUCTION
+description: Practical sodium reduction method for hypertension prevention and control in Malaysian context.
+project: EatWise.AI
+rag_status: canonical_knowledge
+intended_use: retrieval_augmented_generation_for_hypertension_diet_support
+language: English with Malaysian food terms
+medical_boundary: educational_and_lifestyle_support_only_not_diagnosis_or_medication_advice
+---
+
+=== CHUNK START ===
+chunk_id: METHOD_SODIUM_REDUCTION_001
+title: Core sodium limit for EatWise.AI
+method_id: METHOD_SODIUM_REDUCTION
+source: MOH_SALT_GUIDELINE | Guideline_for_healthcare_professionals.pdf | pages 5-6,31,33-34; DASH_OVERVIEW | WES10-DASH-OverviewGuide.pdf | pages 8
+retrieval_keywords: 5g salt, 2000mg sodium, 2300mg sodium, 1500mg sodium, daily sodium limit, salt limit
+word_count: 132
+---
+EatWise.AI should use the sodium limit from the Malaysian salt-reduction materials as a core retrieval fact: adults should aim for less than 5 grams of salt per day, which is less than one teaspoon of salt and is equivalent to about 2,000 mg sodium. DASH weekly menus may show either 2,300 mg sodium per day or, with suggested changes, 1,500 mg sodium per day. For general public chatbot answers in Malaysia, use the simple public message first: less than 5 g salt per day / around 2,000 mg sodium. For users asking for stricter DASH targets, mention that some DASH menus use 1,500 mg sodium with lower-sodium substitutions. Always advise users with kidney disease, heart failure, pregnancy, or medication issues to follow clinician-specific advice.
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_SODIUM_REDUCTION_002
+title: Why salt reduction matters
+method_id: METHOD_SODIUM_REDUCTION
+source: MOH_SALT_GUIDELINE | Guideline_for_healthcare_professionals.pdf | pages 5
+retrieval_keywords: salt raises blood pressure, hypertension risk, public health, too much salt
+word_count: 98
+---
+The MOH guideline frames excess salt as a public-health issue because eating too much salt raises blood pressure, and higher salt intake increases hypertension risk. The chatbot should connect salt reduction to blood pressure in simple language: "Too much salt can make the body hold more fluid and can increase blood pressure, so reducing salt is one practical step for hypertension control." Avoid alarming or absolute language. Do not tell users that salt is the only cause of hypertension. Explain it as one important modifiable dietary factor alongside weight, activity, medication adherence, sleep, and overall diet quality.
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_SODIUM_REDUCTION_003
+title: Three behaviour objectives for reducing salt
+method_id: METHOD_SODIUM_REDUCTION
+source: MOH_SALT_GUIDELINE | Guideline_for_healthcare_professionals.pdf | pages 4
+retrieval_keywords: reduce salty sauces, choose low salt foods, meals outside home, condiments, salt at table
+word_count: 106
+---
+The MOH guideline identifies three behaviour-change objectives that should be used as a default action plan in EatWise.AI: reduce the use of salt, salty sauces, and condiments during cooking and at the table; choose low-salt foods; and reduce the number of meals eaten outside the home. When users ask "how do I reduce sodium?", convert these objectives into a practical plan: cook with less salt, use less soy sauce/oyster sauce/stock cube, stop adding extra salt at the table, compare nutrition labels, choose lower-sodium packaged food, and reduce frequent restaurant or stall meals where salt and sauces are harder to control.
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_SODIUM_REDUCTION_004
+title: Gradual reduction strategy
+method_id: METHOD_SODIUM_REDUCTION
+source: MOH_SALT_GUIDELINE | Guideline_for_healthcare_professionals.pdf | pages 4
+retrieval_keywords: gradual reduction, half salt, herbs and spices, taste adaptation, no added salt
+word_count: 115
+---
+Salt reduction should be framed as gradual because taste buds can adapt over time. The MOH message examples include reducing the amount of salt added during cooking by half gradually, reducing salty sauces, checking labels, eating fewer meals outside the home, having one meal a day with no added salt, increasing herbs and spices instead of salt, and emphasizing that everyone can change gradually. EatWise.AI should avoid unrealistic advice such as "stop all salt immediately" for normal users. A better response is: reduce the salt or sauce amount a little this week, reduce again next week, and use garlic, onion, ginger, lime, chilli, herbs, spices, pepper, turmeric, lemongrass, or fresh ingredients to keep flavour.
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_SODIUM_REDUCTION_005
+title: Hidden salt explanation
+method_id: METHOD_SODIUM_REDUCTION
+source: MOH_SALT_GUIDELINE | Guideline_for_healthcare_professionals.pdf | pages 6,32-33
+retrieval_keywords: hidden salt, processed foods, soy sauce, stock cubes, sambal belacan, budu, cencaluk
+word_count: 96
+---
+When a user says they do not add much salt but still eats high-sodium foods, explain hidden salt. Hidden salt refers to sodium already present in processed foods, sauces, condiments, snacks, canned foods, fast foods, and restaurant meals. MOH key messages include "watch your hidden salt" and "processed foods contain a lot of salt - read the label and choose the lower salt option." EatWise.AI should specifically check for sauces such as soy sauce, fish sauce, oyster sauce, stock cubes, sambal belacan, budu, cencaluk, chilli sauce, tomato sauce, and instant seasoning when estimating sodium risk.
+=== CHUNK END ===

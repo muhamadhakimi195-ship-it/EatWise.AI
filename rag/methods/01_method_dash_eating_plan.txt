@@ -1,0 +1,65 @@
+# DASH Eating Plan Method
+
+method_id: METHOD_DASH_EATING_PLAN
+description: Core hypertension-friendly eating pattern used by EatWise.AI for general diet recommendations.
+project: EatWise.AI
+rag_status: canonical_knowledge
+intended_use: retrieval_augmented_generation_for_hypertension_diet_support
+language: English with Malaysian food terms
+medical_boundary: educational_and_lifestyle_support_only_not_diagnosis_or_medication_advice
+---
+
+=== CHUNK START ===
+chunk_id: METHOD_DASH_EATING_PLAN_001
+title: What DASH means for EatWise.AI
+method_id: METHOD_DASH_EATING_PLAN
+source: DASH_OVERVIEW | WES10-DASH-OverviewGuide.pdf | pages 1
+retrieval_keywords: DASH, hypertension diet, vegetables, fruits, whole grains, low-fat dairy, saturated fat, sugar-sweetened beverages
+word_count: 144
+---
+DASH stands for Dietary Approaches to Stop Hypertension. For EatWise.AI, DASH should be treated as the main evidence-based eating pattern for users who ask about blood pressure, hypertension-friendly meals, or healthier daily food choices. The method focuses on building a diet around vegetables, fruits, whole grains, fish, poultry, beans, nuts, low-fat dairy, and healthier oils. It also limits foods high in saturated fat, such as fatty meats, full-fat dairy products, and tropical oils, and it limits sweets and sugar-sweetened drinks. The chatbot should explain DASH as flexible and practical rather than as a strict crash diet. It should not imply that DASH requires special branded foods. A good response should tell the user to start with gradual changes, for example adding more vegetables and fruit, choosing whole grains, using low-fat dairy, and reducing high-salt processed foods.
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_DASH_EATING_PLAN_002
+title: DASH as a flexible family eating plan
+method_id: METHOD_DASH_EATING_PLAN
+source: DASH_OVERVIEW | WES10-DASH-OverviewGuide.pdf | pages 1,8
+retrieval_keywords: flexible diet, family meals, Malaysian food, healthy version, DASH practical
+word_count: 112
+---
+When users say the DASH diet sounds difficult, EatWise.AI should reassure them that the plan is flexible and can be adapted to family meals, preferences, and different nutritional needs. The plan does not require special foods or hard recipes. The correct framing is: use normal foods, improve the quality of choices, reduce sodium, and keep the average intake close to DASH goals over time. For Malaysian users, this means the app can recommend healthier versions of familiar meals instead of asking them to abandon local food completely. Example response direction: keep rice portions reasonable, add vegetables, choose lean protein, use less salty sauce, and avoid adding extra salt at the table.
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_DASH_EATING_PLAN_003
+title: DASH and overall health goals
+method_id: METHOD_DASH_EATING_PLAN
+source: DASH_OVERVIEW | WES10-DASH-OverviewGuide.pdf | pages 1,8
+retrieval_keywords: blood pressure, LDL cholesterol, weight management, heart healthy, evidence based
+word_count: 96
+---
+DASH should be presented as a heart-healthy eating approach that can help with blood pressure control and other heart health goals. The DASH guide states that following DASH and eating less sodium have been scientifically proven to lower blood pressure. It also describes DASH meals as helping users control blood pressure, manage weight, and lower LDL cholesterol. EatWise.AI should avoid promising a guaranteed medical result for every user. Use careful wording such as: "DASH can support better blood pressure control when followed consistently and combined with medical care, medication when prescribed, and lifestyle habits."
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_DASH_EATING_PLAN_004
+title: DASH journey levels for personalization
+method_id: METHOD_DASH_EATING_PLAN
+source: DASH_OVERVIEW | WES10-DASH-OverviewGuide.pdf | pages 2-4
+retrieval_keywords: DASH level 1, DASH level 2, DASH level 3, beginner, personalization
+word_count: 102
+---
+EatWise.AI can personalize advice using the DASH journey idea. Level 1 is for users who are newly diagnosed, pre-hypertensive, or overwhelmed; responses should explain high blood pressure basics and give small first steps. Level 2 is for users already familiar with DASH; responses can focus on weekly menus, food tracking, potassium-rich foods, physical activity, and calorie reduction. Level 3 is for advanced users or health professionals; responses can explain the science behind DASH, structured goals, and implementation planning. In retrieval metadata, store the user level as beginner, improving, or advanced so the chatbot can answer at the correct depth.
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_DASH_EATING_PLAN_005
+title: Food groups encouraged and limited by DASH
+method_id: METHOD_DASH_EATING_PLAN
+source: DASH_OVERVIEW | WES10-DASH-OverviewGuide.pdf | pages 1,8
+retrieval_keywords: food classification, DASH food groups, lean protein, healthy oils, high saturated fat
+word_count: 95
+---
+For food recommendation retrieval, label foods according to whether they fit DASH well. Encourage: vegetables, fruits, whole grains, low-fat or fat-free dairy, fish, poultry, beans, legumes, nuts, seeds, and healthier oils. Limit: fatty meats, full-fat dairy, tropical oils, sweets, sugar-sweetened drinks, highly processed salty foods, and foods with salty sauces or condiments. The chatbot should use this structure when explaining why a food is recommended or not. Example: "Grilled fish with vegetables is closer to DASH because it provides lean protein and vegetables, but reduce salty sauce to keep sodium lower."
+=== CHUNK END ===

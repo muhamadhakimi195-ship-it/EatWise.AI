@@ -1,0 +1,54 @@
+# DASH Meal Planning Method
+
+method_id: METHOD_DASH_MEAL_PLANNING
+description: Meal planning, worksheets, serving groups, and practical daily planning for DASH-style diet.
+project: EatWise.AI
+rag_status: canonical_knowledge
+intended_use: retrieval_augmented_generation_for_hypertension_diet_support
+language: English with Malaysian food terms
+medical_boundary: educational_and_lifestyle_support_only_not_diagnosis_or_medication_advice
+---
+
+=== CHUNK START ===
+chunk_id: METHOD_DASH_MEAL_PLANNING_001
+title: Weekly meal planning with DASH
+method_id: METHOD_DASH_MEAL_PLANNING
+source: DASH_OVERVIEW | WES10-DASH-OverviewGuide.pdf | pages 3,8
+retrieval_keywords: weekly meal plan, DASH menus, meal planning, Malaysian meal plan
+word_count: 99
+---
+The DASH guide includes a week of menus to help users plan healthy meals. EatWise.AI should use weekly planning instead of only one-off food advice. A meal plan should include fruits, vegetables, whole grains, lean protein such as fish or poultry, beans or legumes, nuts or seeds, low-fat dairy, and healthier oils. The plan should also reduce salty packaged foods, high-saturated-fat foods, sweets, and sugar-sweetened drinks. For Malaysian meals, the system should adapt rather than replace: suggest more vegetables, leaner protein, less gravy, lower-sodium sauce, and reasonable portions of rice or noodles.
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_DASH_MEAL_PLANNING_002
+title: DASH food group tracking
+method_id: METHOD_DASH_MEAL_PLANNING
+source: DASH_OVERVIEW | WES10-DASH-OverviewGuide.pdf | pages 8
+retrieval_keywords: DASH food groups, grains, vegetables, fruits, dairy, nuts, legumes
+word_count: 100
+---
+The DASH guide uses food groups such as grains, vegetables, fruits, dairy, meats/fish/poultry, nuts/seeds/legumes, fats/oils, and sweets/added sugars. EatWise.AI should store meals in a way that maps food items to these groups. This supports better retrieval because the chatbot can answer "what is missing from my meal?" For example, nasi lemak may include grains and fat, but may be low in vegetables; the recommendation could be to add cucumber or vegetables, reduce sambal portion, and choose a leaner protein. The goal is to improve the total meal pattern, not only score single foods.
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_DASH_MEAL_PLANNING_003
+title: Tracking current eating habits
+method_id: METHOD_DASH_MEAL_PLANNING
+source: DASH_OVERVIEW | WES10-DASH-OverviewGuide.pdf | pages 3,8
+retrieval_keywords: worksheets, serving sizes, 1200 calories, 2600 calories, progress tracking
+word_count: 90
+---
+The DASH materials include worksheets to track what users eat and drink, describe serving sizes, assess current eating habits, and monitor progress based on calorie needs ranging from 1,200 to 2,600 calories per day. EatWise.AI can implement this as a progress tracker: current pattern, DASH target, gap, and next action. If users do not know exact calories, the app can still track food groups, sodium-risk foods, eating-out frequency, and portion habits. The chatbot should encourage progress over several days rather than judging one imperfect day.
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_DASH_MEAL_PLANNING_004
+title: Average-over-time principle
+method_id: METHOD_DASH_MEAL_PLANNING
+source: DASH_OVERVIEW | WES10-DASH-OverviewGuide.pdf | pages 8
+retrieval_keywords: average over several days, adherence, off target, recover after salty meal
+word_count: 87
+---
+The DASH menu guide tells users not to worry if some days are off target, and to try keeping the average over several days close to recommended servings and sodium levels. EatWise.AI should use this principle to reduce user guilt and improve adherence. If a user reports one salty meal, the chatbot should not say the diet is ruined. Instead, recommend compensating through the next meals: avoid extra salty sauces, choose vegetables and fruit, drink water, choose home-prepared foods, and return to normal DASH habits.
+=== CHUNK END ===

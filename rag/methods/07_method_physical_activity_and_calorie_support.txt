@@ -1,0 +1,43 @@
+# Physical Activity and Calorie Support Method
+
+method_id: METHOD_ACTIVITY_CALORIE_SUPPORT
+description: Supportive lifestyle advice linked to DASH without replacing clinical care.
+project: EatWise.AI
+rag_status: canonical_knowledge
+intended_use: retrieval_augmented_generation_for_hypertension_diet_support
+language: English with Malaysian food terms
+medical_boundary: educational_and_lifestyle_support_only_not_diagnosis_or_medication_advice
+---
+
+=== CHUNK START ===
+chunk_id: METHOD_ACTIVITY_CALORIE_SUPPORT_001
+title: Physical activity with DASH
+method_id: METHOD_ACTIVITY_CALORIE_SUPPORT
+source: DASH_OVERVIEW | WES10-DASH-OverviewGuide.pdf | pages 3,6
+retrieval_keywords: physical activity, get active with DASH, walking, heart healthy lifestyle
+word_count: 102
+---
+The DASH guide states that being more active supports the benefits of the DASH eating plan and helps make physical activity part of a heart-healthy life. EatWise.AI should provide gentle activity suggestions when relevant, especially for users asking about blood pressure, weight management, or lifestyle. Keep the advice gradual and safe: start with small increases in walking or daily movement, build consistency, and choose activities the user can maintain. Do not provide intense exercise plans for users with symptoms or medical restrictions; advise medical clearance when the user has chest pain, dizziness, severe shortness of breath, or known heart complications.
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_ACTIVITY_CALORIE_SUPPORT_002
+title: Calories and weight support on DASH
+method_id: METHOD_ACTIVITY_CALORIE_SUPPORT
+source: DASH_OVERVIEW | WES10-DASH-OverviewGuide.pdf | pages 3,7
+retrieval_keywords: lowering calories, weight management, food substitutions, sugary drinks, fried foods
+word_count: 102
+---
+The DASH materials include tips for lowering calories and easy food substitutions to help users lose weight and maintain it. EatWise.AI should handle calorie advice as supportive, not punitive. For hypertension users, the app can suggest practical substitutions: choose lower-fat dairy, reduce fried foods, use smaller portions of high-calorie sauces, replace sugary drinks with water, increase vegetables for fullness, and reduce frequent high-salt restaurant meals. If users ask for exact calorie targets, the system should request age, sex, height, weight, activity level, and goal, then give an estimate with a reminder that clinical dietitians can personalize it better.
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_ACTIVITY_CALORIE_SUPPORT_003
+title: Potassium-rich food guidance boundary
+method_id: METHOD_ACTIVITY_CALORIE_SUPPORT
+source: DASH_OVERVIEW | WES10-DASH-OverviewGuide.pdf | pages 3,7
+retrieval_keywords: potassium, kidney disease, heart healthy mineral, fruits, vegetables
+word_count: 85
+---
+The DASH resources include a tool about getting more potassium and describe potassium as a heart-healthy mineral that can help lower high blood pressure. EatWise.AI can recommend potassium-rich whole foods in general, such as fruits, vegetables, beans, and low-fat dairy, when consistent with DASH. However, the chatbot must be careful for users with kidney disease, certain medications, or clinician-imposed potassium restrictions. For those users, it should advise following their doctor's or dietitian's instructions before increasing potassium-rich foods.
+=== CHUNK END ===

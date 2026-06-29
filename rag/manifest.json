@@ -1,0 +1,58 @@
+{
+  "corpus_name": "EatWise.AI Professional RAG Knowledge Corpus",
+  "version": "2.0",
+  "created_utc": "2026-06-28T09:05:21Z",
+  "chunk_count": 57,
+  "method_count": 11,
+  "source_documents": {
+    "DASH_OVERVIEW": {
+      "title": "DASH Eating Plan: Healthy Eating, Proven Results",
+      "filename": "WES10-DASH-OverviewGuide.pdf",
+      "publisher": "National Heart, Lung, and Blood Institute (NHLBI)",
+      "scope": "DASH eating plan overview, meal planning, sodium goals, tools and worksheets."
+    },
+    "MOH_SALT_GUIDELINE": {
+      "title": "Guideline for Healthcare Professionals: Health Education and Communication Tools to Reduce Salt Intake in Malaysia",
+      "filename": "Guideline_for_healthcare_professionals.pdf",
+      "publisher": "Ministry of Health Malaysia",
+      "scope": "Malaysia salt-reduction communication, assessment tools, target audiences, key messages, and local food examples."
+    },
+    "EATWISE_ENGINEERING": {
+      "title": "EatWise.AI RAG engineering policy",
+      "filename": "internal_generated_guidance",
+      "publisher": "EatWise.AI project knowledge engineering",
+      "scope": "RAG response policy, chatbot behavior, and ingestion standards derived for the application."
+    }
+  },
+  "files": [
+    "all_chunks_combined.txt",
+    "chunks.jsonl",
+    "methods/01_method_dash_eating_plan.txt",
+    "methods/02_method_sodium_reduction.txt",
+    "methods/03_method_malaysian_high_salt_food_context.txt",
+    "methods/04_method_label_reading_and_sodium_counting.txt",
+    "methods/05_method_diet_assessment_and_tracking.txt",
+    "methods/06_method_dash_meal_planning.txt",
+    "methods/07_method_physical_activity_and_calorie_support.txt",
+    "methods/08_method_behaviour_change_combi_framework.txt",
+    "methods/09_method_behaviour_messages_and_nudges.txt",
+    "methods/10_method_chatbot_safety_and_response_policy.txt",
+    "methods/11_method_rag_qa_seed_pairs.txt"
+  ],
+  "recommended_embedding_fields": [
+    "text"
+  ],
+  "recommended_metadata_filters": [
+    "method_id",
+    "source_files.filename",
+    "safety_tier",
+    "language"
+  ],
+  "recommended_top_k": 5,
+  "recommended_chunking": {
+    "status": "already_chunked",
+    "target_words_per_chunk": "80-180 words for focused high-precision retrieval",
+    "rationale": "Short, atomic chunks reduce conflicting medical advice and improve citation accuracy."
+  },
+  "medical_disclaimer": "This corpus supports education and lifestyle guidance only. It must not be used as a standalone diagnostic or medication-management system."
+}

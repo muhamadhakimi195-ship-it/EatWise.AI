@@ -1,0 +1,65 @@
+# COMBI Behaviour Change Method
+
+method_id: METHOD_COMBI_BEHAVIOUR_CHANGE
+description: Communication for Behavioural Impact framework adapted for in-app nudges and intervention design.
+project: EatWise.AI
+rag_status: canonical_knowledge
+intended_use: retrieval_augmented_generation_for_hypertension_diet_support
+language: English with Malaysian food terms
+medical_boundary: educational_and_lifestyle_support_only_not_diagnosis_or_medication_advice
+---
+
+=== CHUNK START ===
+chunk_id: METHOD_COMBI_BEHAVIOUR_CHANGE_001
+title: COMBI framework purpose
+method_id: METHOD_COMBI_BEHAVIOUR_CHANGE
+source: MOH_SALT_GUIDELINE | Guideline_for_healthcare_professionals.pdf | pages 1
+retrieval_keywords: COMBI, behaviour change, WHO SHAKE, salt reduction strategy, actionable advice
+word_count: 89
+---
+The MOH guideline adapts the WHO SHAKE package using Communication for Behavioural Impact, or COMBI. COMBI is a behaviour-change approach that uses strategic social mobilisation and social communication to produce measurable behaviour change. For EatWise.AI, COMBI should inform how the app turns information into action. The app should not only explain salt facts; it should guide measurable behaviours such as reducing added salt, using less salty sauce, choosing lower-salt packaged foods, and reducing meals eaten outside the home. RAG chunks should support both education and action.
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_COMBI_BEHAVIOUR_CHANGE_002
+title: Six implementation steps
+method_id: METHOD_COMBI_BEHAVIOUR_CHANGE
+source: MOH_SALT_GUIDELINE | Guideline_for_healthcare_professionals.pdf | pages 1
+retrieval_keywords: six steps, research, target audience, key messages, evaluation, implementation
+word_count: 90
+---
+The MOH guideline lists six steps for developing and implementing a salt-reduction intervention: research salt consumption patterns and intake; identify the target audience; define the goal and specific behavioural objectives; develop key messages; identify communication channels; and establish methods for implementation and evaluation. EatWise.AI can mirror these steps internally. User assessment maps to Step 1, user persona maps to Step 2, personalized goals map to Step 3, chatbot nudges map to Step 4, app notifications/social sharing map to Step 5, and progress tracking maps to Step 6.
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_COMBI_BEHAVIOUR_CHANGE_003
+title: Target audiences for Malaysian salt reduction
+method_id: METHOD_COMBI_BEHAVIOUR_CHANGE
+source: MOH_SALT_GUIDELINE | Guideline_for_healthcare_professionals.pdf | pages 3
+retrieval_keywords: target audience, women household, community, workplace, persona
+word_count: 87
+---
+The MOH guideline identifies three key target audiences for salt-reduction activities: women in the household, communities in both urban and rural settings, and workplace settings. EatWise.AI should use this as a persona dimension. For home cooks, focus on reducing salt and sauces during cooking without reducing food acceptance. For community users, focus on awareness of hidden salt and practical food choices. For workplace users, focus on cafeteria meals, eating out, label reading, and point-system tracking. This improves retrieval because advice differs by user context.
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_COMBI_BEHAVIOUR_CHANGE_004
+title: Communication channels for intervention design
+method_id: METHOD_COMBI_BEHAVIOUR_CHANGE
+source: MOH_SALT_GUIDELINE | Guideline_for_healthcare_professionals.pdf | pages 7-8
+retrieval_keywords: communication channels, social media, workplace, clinics, infographics, recipe cards
+word_count: 76
+---
+The MOH guideline describes multiple communication channels, including public advocacy, community mobilisation, schools or higher learning institutions, local communities, workplace settings, social media, face-to-face engagement, and point-of-service promotion in healthcare centres. For EatWise.AI, this supports multi-channel product features: chatbot education, in-app reminders, infographics, recipe cards, food diary prompts, workplace challenge mode, and clinic/dietitian handoff summaries. The app should keep messages simple, culturally suitable, and easy to act on.
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_COMBI_BEHAVIOUR_CHANGE_005
+title: Implementation and evaluation loop
+method_id: METHOD_COMBI_BEHAVIOUR_CHANGE
+source: MOH_SALT_GUIDELINE | Guideline_for_healthcare_professionals.pdf | pages 9,39
+retrieval_keywords: evaluation, feedback loop, awareness, knowledge, attitudes, practice, real time feedback
+word_count: 96
+---
+The MOH guideline stresses distribution, promotion/public relations, training, and evaluation. It also says feedback should happen in real time so the campaign can adjust direction instead of waiting until the end. EatWise.AI should use the same loop: deliver advice, collect user feedback, evaluate whether the user understood it, check whether behaviour changed, and adjust future responses. Evaluation indicators can include awareness, knowledge, attitudes, practice, policy/environment changes for groups, and behaviour change. For an app, examples include reduced added-salt frequency, fewer high-sodium meals, increased label reading, and improved DASH food group coverage.
+=== CHUNK END ===

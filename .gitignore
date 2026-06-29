@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+.env.local
+
+# Visual Studio
+.vs/
+
+# Logs
+*.log
+
+# Optional cache/database files
+*.sqlite3
+*.db

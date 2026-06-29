@@ -1,0 +1,37 @@
+{
+  "purpose": "Quick retrieval test queries for EatWise.AI RAG evaluation.",
+  "queries": [
+    {
+      "query": "How much salt can a hypertension patient take per day?",
+      "expected_method_id": "METHOD_SODIUM_REDUCTION"
+    },
+    {
+      "query": "Is nasi lemak bad for high blood pressure?",
+      "expected_method_id": "METHOD_MALAYSIAN_FOOD_SALT_CONTEXT"
+    },
+    {
+      "query": "How do I calculate sodium from a bread label?",
+      "expected_method_id": "METHOD_LABEL_READING_SODIUM_COUNTING"
+    },
+    {
+      "query": "What should I write in a 24 hour diet recall?",
+      "expected_method_id": "METHOD_DIET_ASSESSMENT_TRACKING"
+    },
+    {
+      "query": "What is DASH diet?",
+      "expected_method_id": "METHOD_DASH_EATING_PLAN"
+    },
+    {
+      "query": "Can I add soy sauce to my meal?",
+      "expected_method_id": "METHOD_MALAYSIAN_FOOD_SALT_CONTEXT"
+    },
+    {
+      "query": "What should the chatbot say if the answer is medical?",
+      "expected_method_id": "METHOD_CHATBOT_RESPONSE_POLICY"
+    },
+    {
+      "query": "How to design behaviour change nudges for salt reduction?",
+      "expected_method_id": "METHOD_COMBI_BEHAVIOUR_CHANGE"
+    }
+  ]
+}

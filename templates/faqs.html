@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EatWise.AI - FAQs</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+    <header class="d-flex flex-wrap justify-content-center align-items-center py-3 px-4 px-lg-5 mb-4 border-bottom bg-white">
+        <a href="/" class="d-flex align-items-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none">
+            <span class="fs-4">EatWise.AI</span>
+        </a>
+
+        <ul class="nav nav-pills">
+            <li class="nav-item"><a href="/" class="nav-link">Home</a></li>
+            <li class="nav-item"><a href="/features" class="nav-link">Features</a></li>
+            <li class="nav-item"><a href="/faqs" class="nav-link active" aria-current="page">FAQs</a></li>
+            <li class="nav-item"><a href="/about" class="nav-link">About</a></li>
+        </ul>
+    </header>
+
+    <main class="container py-5">
+        <section class="text-center mb-5">
+            <span class="badge text-bg-primary rounded-pill px-3 py-2 mb-3">FAQs</span>
+            <h1 class="display-5 fw-bold">Frequently Asked Questions</h1>
+            <p class="lead text-secondary mx-auto" style="max-width: 760px;">
+                Find quick answers about EatWise.AI, food recognition, health profile, chatbot usage,
+                and hypertension-friendly dietary guidance.
+            </p>
+        </section>
+
+        <section class="row justify-content-center">
+            <div class="col-lg-9">
+                <div class="accordion shadow-sm rounded-4 overflow-hidden" id="faqAccordion">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faqOne">
+                                What is EatWise.AI?
+                            </button>
+                        </h2>
+                        <div id="faqOne" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body text-secondary">
+                                EatWise.AI is a web-based AI system designed to support users in making better dietary decisions,
+                                especially for hypertension awareness. It combines food image recognition, health profile tracking,
+                                and chatbot guidance.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faqTwo">
+                                Can EatWise.AI diagnose hypertension?
+                            </button>
+                        </h2>
+                        <div id="faqTwo" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body text-secondary">
+                                No. EatWise.AI does not diagnose disease or replace doctors. It only provides general dietary
+                                and lifestyle guidance based on user input. Users should consult healthcare professionals for medical advice.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faqThree">
+                                How does the food scan feature work?
+                            </button>
+                        </h2>
+                        <div id="faqThree" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body text-secondary">
+                                Users upload a food image, and the system predicts the food category using a trained image classification model.
+                                The result is then used to support food-related advice.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faqFour">
+                                Why do I need to enter my health profile?
+                            </button>
+                        </h2>
+                        <div id="faqFour" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body text-secondary">
+                                Your health profile helps the system provide more personalized guidance. Values such as blood pressure,
+                                BMI, cholesterol, glucose, and heart rate are used to generate better recommendations.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faqFive">
+                                Is the chatbot answer always correct?
+                            </button>
+                        </h2>
+                        <div id="faqFive" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body text-secondary">
+                                The chatbot is designed to give helpful general guidance, but AI responses may not always be perfect.
+                                Users should treat it as supportive information and not as final medical advice.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faqSix">
+                                Who is the target user of EatWise.AI?
+                            </button>
+                        </h2>
+                        <div id="faqSix" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body text-secondary">
+                                EatWise.AI is mainly designed for users who want to improve their food choices and monitor hypertension-related
+                                health awareness. It is also useful for general users who want simple food and nutrition guidance.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card border-0 shadow-sm rounded-4 mt-5">
+                    <div class="card-body p-4 text-center">
+                        <h4 class="fw-bold">Still have questions?</h4>
+                        <p class="text-secondary">
+                            You can ask the EatWise.AI chatbot after logging in to get food and lifestyle guidance.
+                        </p>
+                        <a href="/login" class="btn btn-primary rounded-pill px-4">
+                            Go to Login
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="text-center text-secondary small py-4">
+        &copy; 2026 EatWise.AI. All rights reserved.
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

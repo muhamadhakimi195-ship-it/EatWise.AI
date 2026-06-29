@@ -1,0 +1,255 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --ew-primary: #2563eb;
+    --ew-primary-dark: #1d4ed8;
+    --ew-bg: #f8fafc;
+    --ew-surface: #ffffff;
+    --ew-border: #e2e8f0;
+    --ew-text: #1e293b;
+    --ew-muted: #64748b;
+    --ew-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+}
+
+body {
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: radial-gradient(circle at top left, #eff6ff 0, #f8fafc 32%, #f8fafc 100%);
+   
+    color: var(--ew-text);
+    min-height: 100vh;
+}
+
+.eatwise-navbar { 
+    backdrop-filter: blur(18px); 
+    z-index: 1050;
+    box-shadow: 0 4px 18px rgba(15, 23, 42, 0.06);
+}
+.brand-mark {
+    width: 38px;
+    height: 38px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--ew-primary), #60a5fa);
+    color: #fff;
+    font-size: .85rem;
+    box-shadow: 0 8px 20px rgba(37, 99, 235, .25);
+}
+.nav-link { font-weight: 600; color: #475569; }
+.nav-link.active, .nav-link:hover { color: var(--ew-primary) !important; }
+
+.hero-card {
+    border: 1px solid rgba(37, 99, 235, .10);
+    border-radius: 28px;
+    background:
+        linear-gradient(135deg, rgba(37, 99, 235, .12), rgba(255,255,255,.78)),
+        #ffffff;
+    box-shadow: var(--ew-shadow);
+}
+.eyebrow {
+    color: var(--ew-primary);
+    font-size: .78rem;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    font-weight: 800;
+}
+.risk-score { font-size: 4rem; line-height: .9; font-weight: 800; color: var(--ew-primary); }
+.progress-bar { background: var(--ew-primary); transition: width .5s ease; }
+
+.stat-card {
+    background: var(--ew-surface);
+    border: 1px solid var(--ew-border);
+    border-radius: 22px;
+    padding: 22px;
+    box-shadow: 0 4px 20px rgba(15, 23, 42, .04);
+    transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+.stat-card:hover {
+    transform: translateY(-4px);
+    border-color: #bfdbfe;
+    box-shadow: var(--ew-shadow);
+}
+.stat-icon {
+    width: 46px;
+    height: 46px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 18px;
+    font-size: 1.1rem;
+}
+.stat-label {
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    color: var(--ew-muted);
+    font-size: .72rem;
+    font-weight: 800;
+    margin-bottom: 6px;
+}
+.stat-card h3 { font-weight: 800; margin-bottom: 2px; }
+
+.metric-tile {
+    border: 1px solid var(--ew-border);
+    border-radius: 18px;
+    padding: 18px;
+    background: #fff;
+}
+.metric-tile .label {
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    color: var(--ew-muted);
+    font-size: .7rem;
+    font-weight: 800;
+    margin-bottom: 4px;
+}
+.metric-tile .value { font-size: 1.4rem; font-weight: 800; }
+.metric-tile .unit { font-size: .78rem; color: var(--ew-muted); }
+
+.quick-action-card {
+    text-decoration: none;
+    color: var(--ew-text);
+    background: #fff;
+    border: 1px solid var(--ew-border);
+    border-radius: 22px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    box-shadow: 0 4px 20px rgba(15, 23, 42, .04);
+    transition: all .18s ease;
+}
+.quick-action-card:hover {
+    transform: translateY(-3px);
+    border-color: #93c5fd;
+    box-shadow: var(--ew-shadow);
+    color: var(--ew-primary);
+}
+.quick-action-card h3 { font-size: 1rem; font-weight: 800; margin-bottom: 2px; }
+.quick-action-card p { margin: 0; color: var(--ew-muted); font-size: .86rem; }
+.quick-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 16px;
+    background: #eff6ff;
+    color: var(--ew-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+.empty-state { background: #f8fafc; border: 1px dashed #cbd5e1; }
+
+.btn-primary {
+    background: var(--ew-primary);
+    border-color: var(--ew-primary);
+    box-shadow: 0 10px 20px rgba(37, 99, 235, .18);
+}
+.btn-primary:hover { background: var(--ew-primary-dark); border-color: var(--ew-primary-dark); }
+
+@media (max-width: 576px) {
+    .risk-score { font-size: 3rem; }
+    .hero-card { border-radius: 22px; }
+}
+
+
+/* =========================================================
+   Header / Navbar full-width fix
+   Scope: header only. This keeps the existing EatWise.AI
+   logo, nav buttons, active pill and Chatbot button design,
+   but makes the white header block fill the full viewport.
+   ========================================================= */
+html,
+body {
+    width: 100%;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+.eatwise-navbar {
+    position: sticky !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100vw !important;
+    max-width: none !important;
+    margin: 0 !important;
+    z-index: 1000 !important;
+    background: #ffffff !important;
+    border-bottom: 1px solid var(--ew-border) !important;
+    box-shadow: 0 2px 14px rgba(15, 23, 42, 0.06);
+    backdrop-filter: blur(18px);
+}
+
+.eatwise-navbar > .container,
+.eatwise-navbar > .container-fluid,
+.eatwise-navbar .header-inner {
+    width: 100% !important;
+    max-width: none !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    padding-left: 18px !important;
+    padding-right: 18px !important;
+}
+
+.eatwise-navbar .navbar-brand {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    margin-right: 18px;
+}
+
+.eatwise-navbar .navbar-collapse {
+    flex-grow: 0;
+}
+
+.eatwise-navbar .navbar-nav {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+}
+
+.eatwise-navbar .nav-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border-radius: 999px;
+    padding: 10px 14px;
+    font-weight: 600;
+    color: #475569;
+    white-space: nowrap;
+}
+
+.eatwise-navbar .nav-link.active,
+.eatwise-navbar .nav-link:hover {
+    color: var(--ew-primary) !important;
+    background: #eff6ff;
+}
+
+.eatwise-navbar .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    white-space: nowrap;
+}
+
+.eatwise-navbar + main {
+    padding-top: 28px !important;
+}
+
+@media (max-width: 991.98px) {
+    .eatwise-navbar .navbar-collapse {
+        flex-basis: 100%;
+        flex-grow: 1;
+    }
+
+    .eatwise-navbar .navbar-nav {
+        align-items: stretch !important;
+        gap: 8px;
+        margin-top: 12px;
+    }
+
+    .eatwise-navbar .nav-link,
+    .eatwise-navbar .btn-primary {
+        justify-content: center;
+        width: 100%;
+    }
+}

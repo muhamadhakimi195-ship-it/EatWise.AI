@@ -1,0 +1,54 @@
+# Behaviour Messages and Nudges Method
+
+method_id: METHOD_BEHAVIOUR_MESSAGES_NUDGES
+description: Approved style of salt-reduction messaging for chatbot and app notifications.
+project: EatWise.AI
+rag_status: canonical_knowledge
+intended_use: retrieval_augmented_generation_for_hypertension_diet_support
+language: English with Malaysian food terms
+medical_boundary: educational_and_lifestyle_support_only_not_diagnosis_or_medication_advice
+---
+
+=== CHUNK START ===
+chunk_id: METHOD_BEHAVIOUR_MESSAGES_NUDGES_001
+title: Key messages for general public
+method_id: METHOD_BEHAVIOUR_MESSAGES_NUDGES
+source: MOH_SALT_GUIDELINE | Guideline_for_healthcare_professionals.pdf | pages 6
+retrieval_keywords: hidden salt message, processed foods, 5g salt, skip the salt, notification
+word_count: 98
+---
+General EatWise.AI sodium messages should be short, specific, and easy to understand. Use messages such as: "Watch your hidden salt - many foods contain salt even when they do not taste very salty"; "Processed foods can be high in salt - read the label and choose the lower-salt option"; "Know your salt limit - aim for less than 5 g salt per day, about 2,000 mg sodium"; "Only a small amount of table salt is enough for home cooking"; and "Skip the salt when possible." These messages should be used as retrieval-backed notification templates and chatbot microcopy.
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_BEHAVIOUR_MESSAGES_NUDGES_002
+title: Messages for women or home cooks
+method_id: METHOD_BEHAVIOUR_MESSAGES_NUDGES
+source: MOH_SALT_GUIDELINE | Guideline_for_healthcare_professionals.pdf | pages 6
+retrieval_keywords: home cook, family, soy sauce, fish sauce, stock cube, gradual reduction
+word_count: 88
+---
+The MOH guideline includes household messages that focus on protecting the family and gradually reducing salt without making food unacceptable. EatWise.AI can adapt this tone for home cooks: be generous with care, not salt; protect your family by reducing salt gradually; today less, tomorrow lesser; you can make a difference; and watch salty sauces such as soy sauce, fish sauce, and stock cubes. The chatbot should avoid blaming the person who cooks. It should frame the user as someone who can improve family health with small changes.
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_BEHAVIOUR_MESSAGES_NUDGES_003
+title: Restaurant and eating-out nudges
+method_id: METHOD_BEHAVIOUR_MESSAGES_NUDGES
+source: MOH_SALT_GUIDELINE | Guideline_for_healthcare_professionals.pdf | pages 4,6
+retrieval_keywords: eating out, restaurant, less sauce, gravy on side, harm reduction
+word_count: 87
+---
+Because one MOH behaviour objective is reducing the number of meals eaten outside the home, EatWise.AI should include eating-out nudges. Recommended messages: choose one lower-sodium meal today, ask for less sauce or gravy, avoid adding extra kicap or salt, choose soup or gravy on the side, avoid finishing salty soup bases, pick dishes with vegetables and lean protein, and balance a salty meal with lower-sodium choices later. Do not shame users for eating out. The correct approach is harm reduction and better choices.
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_BEHAVIOUR_MESSAGES_NUDGES_004
+title: Pre-testing and refining messages
+method_id: METHOD_BEHAVIOUR_MESSAGES_NUDGES
+source: MOH_SALT_GUIDELINE | Guideline_for_healthcare_professionals.pdf | pages 5-6
+retrieval_keywords: pre-testing, message refinement, user testing, jargon-free, behaviour nudge
+word_count: 85
+---
+The MOH guideline says key messages should be developed, tested, and refined. Pre-testing helps ensure that the target audience understands the message, catches costly mistakes early, improves appeal and believability, and confirms the best delivery method. In EatWise.AI, this means chatbot messages and notifications should be tested with users before final deployment. Track whether users understand the message, whether they find it culturally natural, and whether it leads to a clear action. Avoid overly technical wording, jargon, acronyms, or messages that sound judgmental.
+=== CHUNK END ===

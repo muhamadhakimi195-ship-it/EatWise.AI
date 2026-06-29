@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EatWise.AI - Chatbot</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="/static/dashboard.css">
+    <link rel="stylesheet" href="/static/chat.css">
+</head>
+<body class="chat-page">
+    <nav class="navbar navbar-expand-lg bg-white border-bottom fixed-top eatwise-navbar">
+        <div class="container-fluid header-inner py-2">
+            <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="/dashboard">
+                
+                <span>EatWise.AI</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-lg-2">
+                    <li class="nav-item"><a class="nav-link" href="/dashboard"><i class="fa-solid fa-chart-simple me-2"></i>Dashboard</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/health-profile"><i class="fa-solid fa-heart-pulse me-2"></i>Health Profile</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/recognition"><i class="fa-solid fa-camera me-2"></i>Food Scan</a></li>
+                    <li class="nav-item"><a class="btn btn-primary rounded-pill px-4 active" href="/chat"><i class="fa-solid fa-comments me-2"></i>Chatbot</a></li>
+                    <li class="nav-item"><a class="nav-link text-danger" href="/logout"><i class="fa-solid fa-right-from-bracket me-2"></i>Logout</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container-fluid chat-main chat-main-wide py-4 py-lg-5">
+        <section class="hero-card chat-hero p-4 p-lg-5 mb-4">
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-3">
+                <div>
+                    <span class="eyebrow">AI nutrition assistant</span>
+                    <h1 class="h2 fw-bold mt-2 mb-2">Ask EatWise.AI Chatbot</h1>
+                    <p class="text-secondary mb-0">Ask about hypertension-friendly food choices, blood pressure control, and healthier alternatives based on your profile.</p>
+                </div>
+                <a href="/health-profile" class="btn btn-light border rounded-pill px-4">
+                    <i class="fa-solid fa-user-pen me-2"></i>Update Profile
+                </a>
+            </div>
+        </section>
+
+        <section class="chat-workspace">
+            <aside class="chat-sidebar-card">
+                <div class="d-flex align-items-center justify-content-between gap-2 mb-3">
+                    <div>
+                        <p class="stat-label mb-1">Conversation</p>
+                        <h2 class="h5 fw-bold mb-0">Chat History</h2>
+                    </div>
+                    <div class="chat-side-icon"><i class="fa-solid fa-clock-rotate-left"></i></div>
+                </div>
+
+                <button class="btn btn-primary rounded-pill w-100 new-chat-btn mb-3">
+                    <i class="fa-solid fa-plus me-2"></i>New Chat
+                </button>
+
+                <div class="history-list"></div>
+
+                <div class="chat-sidebar-note mt-3">
+                    <i class="fa-solid fa-circle-info text-primary me-2"></i>
+                    <span>Previous chats are saved automatically for reference.</span>
+                </div>
+            </aside>
+
+            <section class="chat-panel-card">
+                <div class="chat-panel-header">
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="chat-bot-icon"><i class="fa-solid fa-robot"></i></div>
+                        <div>
+                            <h2 class="h5 fw-bold mb-1">EatWise.AI Assistant</h2>
+                            <p class="small text-secondary mb-0">Personalised hypertension and dietary guidance</p>
+                        </div>
+                    </div>
+                    <span class="badge rounded-pill text-bg-primary px-3 py-2">LLM Ready</span>
+                </div>
+
+                <div id="chat-box" class="messages-container">
+                    <div class="message-row bot">
+                        <div class="message-avatar"><i class="fa-solid fa-robot"></i></div>
+                        <div class="message-bubble">
+                            Welcome to EatWise.AI. Ask me about hypertension-friendly meals, food alternatives, or lifestyle tips based on your health profile.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chat-input-area">
+                    <div class="chat-input-wrapper">
+                        <input type="text" id="user-input" class="form-control" placeholder="Ask about food, blood pressure, or healthier choices...">
+                        <button class="btn btn-primary send-btn" onclick="sendMessage()" aria-label="Send message">
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </div>
+                    <p class="small text-secondary mt-2 mb-0">EatWise.AI gives support guidance only and does not replace professional medical advice.</p>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="/static/chat.js?v=3"></script>
+</body>
+</html>

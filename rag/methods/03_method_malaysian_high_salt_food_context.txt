@@ -1,0 +1,65 @@
+# Malaysian High-Salt Food Context Method
+
+method_id: METHOD_MALAYSIAN_FOOD_SALT_CONTEXT
+description: Local Malaysian food and ingredient knowledge for sodium-aware retrieval and food explanations.
+project: EatWise.AI
+rag_status: canonical_knowledge
+intended_use: retrieval_augmented_generation_for_hypertension_diet_support
+language: English with Malaysian food terms
+medical_boundary: educational_and_lifestyle_support_only_not_diagnosis_or_medication_advice
+---
+
+=== CHUNK START ===
+chunk_id: METHOD_MALAYSIAN_FOOD_SALT_CONTEXT_001
+title: Main Malaysian dietary salt sources named by MOH
+method_id: METHOD_MALAYSIAN_FOOD_SALT_CONTEXT
+source: MOH_SALT_GUIDELINE | Guideline_for_healthcare_professionals.pdf | pages 5
+retrieval_keywords: Malaysian food, local kuih, noodles, bread, mihun, fried rice, soy sauce
+word_count: 109
+---
+For Malaysian-context answers, EatWise.AI should recognize common salt sources identified in the MOH guideline. Examples include local kuih, noodles, bread, small noodles or mihun, flavoured rice such as fried rice, and sauces including soy sauce. The app should not classify every Malaysian dish as unhealthy. Instead, it should identify the sodium drivers inside the dish: salty sauce, seasoning paste, stock cube, processed meat, salted fish, anchovies, dried shrimp, gravy, soup base, or restaurant preparation. Good answer pattern: "The dish can fit occasionally, but the sodium may be high because of the sauce/seasoning. Choose less gravy, ask for less sauce, and balance with vegetables and plain water."
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_MALAYSIAN_FOOD_SALT_CONTEXT_002
+title: Sauces and condiments to flag
+method_id: METHOD_MALAYSIAN_FOOD_SALT_CONTEXT
+source: MOH_SALT_GUIDELINE | Guideline_for_healthcare_professionals.pdf | pages 18
+retrieval_keywords: budu, cencaluk, soy sauce, sambal belacan, tomato sauce, chilli sauce, asam boi
+word_count: 95
+---
+The Food Frequency Questionnaire in the MOH guideline lists seasoning and flavouring items that should be treated as sodium-risk ingredients: budu sauce, cencaluk, light soy sauce, thick soy sauce, sambal belacan, tomato sauce, chilli sauce, soy sauce sambal, and asam boi. EatWise.AI should use these terms as retrieval synonyms when users upload food images or type meal descriptions. If a recognized food includes any of these condiments, the chatbot should recommend reducing the amount, serving sauce on the side, diluting flavour with lime or herbs, or choosing a lower-sodium version when available.
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_MALAYSIAN_FOOD_SALT_CONTEXT_003
+title: Processed and snack foods to flag
+method_id: METHOD_MALAYSIAN_FOOD_SALT_CONTEXT
+source: MOH_SALT_GUIDELINE | Guideline_for_healthcare_professionals.pdf | pages 18,20
+retrieval_keywords: salted nuts, keropok, chips, papadom, canned sardine, canned tuna, processed food
+word_count: 84
+---
+The MOH food-frequency examples include snacks and processed foods that often contribute salt: pickles, salted nuts, fish or prawn crisps, potato chips, keropok kentang, kerepek rangup or maruku, papadom/appalam, canned sardines, canned tuna, creamy soup, and processed fast-food items. For RAG retrieval, tag these as "processed_or_snack_sodium_risk" rather than automatically forbidden. The chatbot response should be practical: reduce frequency, choose smaller portions, read labels, choose lower-sodium options, and replace with fruit, unsalted nuts, fresh vegetables, or home-prepared snacks when possible.
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_MALAYSIAN_FOOD_SALT_CONTEXT_004
+title: Rice, noodle and cooked-food dishes to treat as sodium variable
+method_id: METHOD_MALAYSIAN_FOOD_SALT_CONTEXT
+source: MOH_SALT_GUIDELINE | Guideline_for_healthcare_professionals.pdf | pages 19
+retrieval_keywords: nasi lemak, fried rice, mee goreng, laksa, briyani, instant noodle, chicken rice
+word_count: 106
+---
+The MOH food-frequency examples include many cooked dishes such as fried kueh teow, sizzling noodle, mee kolok, Penang laksa, laksam, fried noodle, jawa noodle, curry noodle, instant noodle, fried instant noodle, noodle soup, fried rice vermicelli, rice vermicelli soup, chicken rice, briyani rice, nasi dagang, fried rice, nasi kerabu, steamed rice, nasi lemak, and flavoured rice. EatWise.AI should not mark these dishes as equally salty. Sodium depends on sauce, soup base, seasoning powder, salted ingredients, gravy, portion size, and where the meal is prepared. For food recognition, classify the dish, then retrieve the sodium-risk explanation and ask about sauce/gravy/portion if needed.
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_MALAYSIAN_FOOD_SALT_CONTEXT_005
+title: Animal-protein dishes with sodium-risk preparation
+method_id: METHOD_MALAYSIAN_FOOD_SALT_CONTEXT
+source: MOH_SALT_GUIDELINE | Guideline_for_healthcare_professionals.pdf | pages 17
+retrieval_keywords: ayam kicap, ikan bilis, salted fish, dried shrimp, satay, salted egg, rendang
+word_count: 109
+---
+The MOH questionnaire includes meat and seafood dishes that should trigger sodium-risk checks based on preparation method: chicken or beef cooked with soy sauce, chilli sauce, curry, gulai, rendang, soup with soy sauce, satay, fish cooked with sambal or soy sauce, anchovies, sambal tumis ikan bilis, salted fish, dried squid, dried shrimp, tofu cooked with bean paste, and salted egg. In EatWise.AI, the recognized protein should be separated from the cooking method. Grilled fish can be a healthier protein, but salted fish or fish with heavy soy sauce is a sodium concern. Chicken can fit DASH, but fried chicken or chicken with salty sauce should be moderated.
+=== CHUNK END ===

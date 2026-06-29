@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EatWise.AI - Health Profile</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="/static/dashboard.css">
+    <link rel="stylesheet" href="/static/health_profile.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-white border-bottom fixed-top eatwise-navbar">
+        <div class="container-fluid header-inner py-2">
+            <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="/dashboard">
+                
+                <span>EatWise.AI</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-lg-2">
+                    <li class="nav-item"><a class="nav-link" href="/dashboard"><i class="fa-solid fa-chart-simple me-2"></i>Dashboard</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="/health-profile"><i class="fa-solid fa-heart-pulse me-2"></i>Health Profile</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/recognition"><i class="fa-solid fa-camera me-2"></i>Food Scan</a></li>
+                    <li class="nav-item"><a class="btn btn-primary rounded-pill px-4" href="/chat"><i class="fa-solid fa-comments me-2"></i>Chatbot</a></li>
+                    <li class="nav-item"><a class="nav-link text-danger" href="/logout"><i class="fa-solid fa-right-from-bracket me-2"></i>Logout</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4 py-lg-5">
+        <div class="row g-4">
+            <div class="col-lg-8">
+                <section class="profile-card p-4 p-lg-5">
+                    <div class="d-flex flex-wrap justify-content-between align-items-start gap-3 mb-4">
+                        <div>
+                            <span class="eyebrow">Health profile</span>
+                            <h1 class="h2 fw-bold mt-2 mb-2">Enter Your Health Values</h1>
+                            <p class="text-secondary mb-0">Use the original styled sliders or type values manually in the number box on the right.</p>
+                        </div>
+                        <span id="model-status" class="badge rounded-pill text-bg-secondary px-3 py-2">Checking model...</span>
+                    </div>
+
+                    <form id="health-form" class="d-grid gap-3">
+                        <div id="slider-grid" class="slider-grid"></div>
+
+                        <div class="risk-extra-card mt-2">
+                            <h2 class="h6 fw-bold mb-3">Additional Risk Factors</h2>
+                            <div class="row g-2">
+                                <div class="col-md-4">
+                                    <input type="checkbox" class="btn-check" id="smoker" autocomplete="off">
+                                    <label class="btn btn-outline-primary w-100 rounded-pill" for="smoker"><i class="fa-solid fa-smoking me-2"></i>Smoker</label>
+                                </div>
+                                <div class="col-md-4">
+                                    <input type="checkbox" class="btn-check" id="diabetes" autocomplete="off">
+                                    <label class="btn btn-outline-primary w-100 rounded-pill" for="diabetes"><i class="fa-solid fa-droplet me-2"></i>Diabetes</label>
+                                </div>
+                                <div class="col-md-4">
+                                    <input type="checkbox" class="btn-check" id="bpmeds" autocomplete="off">
+                                    <label class="btn btn-outline-primary w-100 rounded-pill" for="bpmeds"><i class="fa-solid fa-pills me-2"></i>BP Meds</label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="d-flex flex-wrap gap-2 justify-content-end pt-3">
+                            <button type="button" id="resetBtn" class="btn btn-light border rounded-pill px-4"><i class="fa-solid fa-rotate-left me-2"></i>Reset</button>
+                            <button type="submit" id="saveBtn" class="btn btn-primary rounded-pill px-4"><i class="fa-solid fa-floppy-disk me-2"></i>Calculate & Save Profile</button>
+                        </div>
+                    </form>
+                </section>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="sticky-lg-top profile-side" style="top: 96px;">
+                    <div class="risk-widget bg-white rounded-4 p-4 shadow-sm border mb-3">
+                        <p class="text-uppercase text-secondary small fw-semibold mb-1">Live risk preview</p>
+                        <div class="d-flex align-items-end gap-2 mb-2">
+                            <h2 id="preview-score" class="risk-score mb-0">--</h2>
+                            <span class="text-secondary mb-2">/100</span>
+                        </div>
+                        <span id="preview-badge" class="badge rounded-pill text-bg-secondary px-3 py-2 mb-3">Not calculated</span>
+                        <div class="progress rounded-pill mb-3" style="height: 10px;">
+                            <div id="preview-progress" class="progress-bar" style="width:0%;"></div>
+                        </div>
+                        <p id="preview-advice" class="text-secondary small mb-0">Adjust your values to preview your risk.</p>
+                    </div>
+
+                    <div class="quick-tip-card p-4 rounded-4 border bg-white shadow-sm">
+                        <h3 class="h6 fw-bold mb-3"><i class="fa-solid fa-circle-info text-primary me-2"></i>Flow</h3>
+                        <ol class="small text-secondary mb-0 ps-3">
+                            <li>Drag slider or type value on the right.</li>
+                            <li>BMI updates automatically from height and weight.</li>
+                            <li>Save profile to update dashboard summary.</li>
+                            <li>Use chatbot or food scan for recommendations.</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div id="saveToast" class="toast align-items-center border-0" role="alert">
+            <div class="d-flex">
+                <div id="toastBody" class="toast-body">Saved.</div>
+                <button type="button" class="btn-close me-2 m-auto" data-bs-dismiss="toast"></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/static/health_profile.js"></script>
+</body>
+</html>

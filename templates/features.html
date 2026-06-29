@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EatWise.AI - Features</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+    <header class="d-flex flex-wrap justify-content-center align-items-center py-3 px-4 px-lg-5 mb-4 border-bottom bg-white">
+        <a href="/" class="d-flex align-items-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none">
+            <span class="fs-4">EatWise.AI</span>
+        </a>
+
+        <ul class="nav nav-pills">
+            <li class="nav-item"><a href="/" class="nav-link">Home</a></li>
+            <li class="nav-item"><a href="/features" class="nav-link active" aria-current="page">Features</a></li>
+            <li class="nav-item"><a href="/faqs" class="nav-link">FAQs</a></li>
+            <li class="nav-item"><a href="/about" class="nav-link">About</a></li>
+        </ul>
+    </header>
+
+    <main class="container py-5">
+        <section class="text-center mb-5">
+            <span class="badge text-bg-primary rounded-pill px-3 py-2 mb-3">System Features</span>
+            <h1 class="display-5 fw-bold">Smarter Food Decisions for Better Health</h1>
+            <p class="lead text-secondary mx-auto" style="max-width: 760px;">
+                EatWise.AI combines food recognition, health profile tracking, hypertension risk awareness,
+                and AI chatbot support to help users make more informed dietary choices.
+            </p>
+        </section>
+
+        <section class="row g-4 mb-5">
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 border-0 shadow-sm rounded-4">
+                    <div class="card-body p-4">
+                        <div class="fs-1 mb-3">📸</div>
+                        <h5 class="fw-bold">Food Image Recognition</h5>
+                        <p class="text-secondary">
+                            Upload food images and let the system identify Malaysian food using a trained vision model.
+                        </p>
+                        <button class="btn btn-outline-primary btn-sm rounded-pill" data-bs-toggle="collapse" data-bs-target="#foodScanInfo">
+                            Learn More
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 border-0 shadow-sm rounded-4">
+                    <div class="card-body p-4">
+                        <div class="fs-1 mb-3">❤️</div>
+                        <h5 class="fw-bold">Health Profile</h5>
+                        <p class="text-secondary">
+                            Users can store health details such as blood pressure, BMI, glucose, cholesterol, and heart rate.
+                        </p>
+                        <button class="btn btn-outline-primary btn-sm rounded-pill" data-bs-toggle="collapse" data-bs-target="#profileInfo">
+                            Learn More
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 border-0 shadow-sm rounded-4">
+                    <div class="card-body p-4">
+                        <div class="fs-1 mb-3">🤖</div>
+                        <h5 class="fw-bold">AI Chatbot</h5>
+                        <p class="text-secondary">
+                            Ask food and lifestyle questions and receive simple AI-powered dietary guidance.
+                        </p>
+                        <button class="btn btn-outline-primary btn-sm rounded-pill" data-bs-toggle="collapse" data-bs-target="#chatbotInfo">
+                            Learn More
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 border-0 shadow-sm rounded-4">
+                    <div class="card-body p-4">
+                        <div class="fs-1 mb-3">📊</div>
+                        <h5 class="fw-bold">Risk Indicator</h5>
+                        <p class="text-secondary">
+                            The system provides a health risk indicator based on the user’s health profile.
+                        </p>
+                        <button class="btn btn-outline-primary btn-sm rounded-pill" data-bs-toggle="collapse" data-bs-target="#riskInfo">
+                            Learn More
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-5">
+            <div class="collapse mb-3" id="foodScanInfo">
+                <div class="alert alert-primary rounded-4">
+                    <strong>Food Image Recognition:</strong> This feature helps users identify food from uploaded images.
+                    It is useful for users who may not know the exact food name or want quick food-related guidance.
+                </div>
+            </div>
+
+            <div class="collapse mb-3" id="profileInfo">
+                <div class="alert alert-success rounded-4">
+                    <strong>Health Profile:</strong> The health profile allows the system to personalize recommendations
+                    based on user-specific values such as blood pressure, BMI, cholesterol, and glucose.
+                </div>
+            </div>
+
+            <div class="collapse mb-3" id="chatbotInfo">
+                <div class="alert alert-warning rounded-4">
+                    <strong>AI Chatbot:</strong> The chatbot gives general nutrition and lifestyle guidance.
+                    It does not replace professional medical advice.
+                </div>
+            </div>
+
+            <div class="collapse mb-3" id="riskInfo">
+                <div class="alert alert-danger rounded-4">
+                    <strong>Risk Indicator:</strong> The risk indicator helps users understand their current health status
+                    and encourages better lifestyle awareness.
+                </div>
+            </div>
+        </section>
+
+        <section class="card border-0 shadow-sm rounded-4">
+            <div class="card-body p-4 p-md-5">
+                <h2 class="fw-bold mb-4 text-center">How EatWise.AI Works</h2>
+
+                <div class="row g-4 text-center">
+                    <div class="col-md-3">
+                        <div class="p-3 bg-light rounded-4 h-100">
+                            <div class="fs-2 mb-2">1️⃣</div>
+                            <h6 class="fw-bold">Create Account</h6>
+                            <p class="small text-secondary mb-0">User signs up and logs into the system.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3">
+                        <div class="p-3 bg-light rounded-4 h-100">
+                            <div class="fs-2 mb-2">2️⃣</div>
+                            <h6 class="fw-bold">Add Health Profile</h6>
+                            <p class="small text-secondary mb-0">User enters health information for personalization.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3">
+                        <div class="p-3 bg-light rounded-4 h-100">
+                            <div class="fs-2 mb-2">3️⃣</div>
+                            <h6 class="fw-bold">Scan Food</h6>
+                            <p class="small text-secondary mb-0">User uploads food image for recognition and analysis.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3">
+                        <div class="p-3 bg-light rounded-4 h-100">
+                            <div class="fs-2 mb-2">4️⃣</div>
+                            <h6 class="fw-bold">Get AI Advice</h6>
+                            <p class="small text-secondary mb-0">System provides food and health-related guidance.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="text-center text-secondary small py-4">
+        &copy; 2026 EatWise.AI. All rights reserved.
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

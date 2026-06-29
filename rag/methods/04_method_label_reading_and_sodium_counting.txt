@@ -1,0 +1,54 @@
+# Nutrition Label Reading and Sodium Counting Method
+
+method_id: METHOD_LABEL_READING_SODIUM_COUNTING
+description: How EatWise.AI should answer label-reading and sodium-counting questions.
+project: EatWise.AI
+rag_status: canonical_knowledge
+intended_use: retrieval_augmented_generation_for_hypertension_diet_support
+language: English with Malaysian food terms
+medical_boundary: educational_and_lifestyle_support_only_not_diagnosis_or_medication_advice
+---
+
+=== CHUNK START ===
+chunk_id: METHOD_LABEL_READING_SODIUM_COUNTING_001
+title: Nutrition label reading for sodium
+method_id: METHOD_LABEL_READING_SODIUM_COUNTING
+source: MOH_SALT_GUIDELINE | Guideline_for_healthcare_professionals.pdf | pages 14,16; DASH_OVERVIEW | WES10-DASH-OverviewGuide.pdf | pages 2,7
+retrieval_keywords: nutrition facts, sodium, natrium, serving size, per serving, label reading
+word_count: 99
+---
+When a user asks whether a packaged food is suitable for hypertension, EatWise.AI should guide them to read the Nutrition Information Panel. The key nutrient to check is sodium, also written as natrium in some contexts. A simple response should ask for sodium per serving, serving size, servings per packet, and how much the user will actually eat. The chatbot should warn that a product can look acceptable per serving but become high in sodium if the user eats multiple servings. It should also remind users to compare similar products and choose the lower-sodium option when available.
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_LABEL_READING_SODIUM_COUNTING_002
+title: Sodium calculation from labels
+method_id: METHOD_LABEL_READING_SODIUM_COUNTING
+source: MOH_SALT_GUIDELINE | Guideline_for_healthcare_professionals.pdf | pages 16
+retrieval_keywords: sodium calculation, servings, 530 mg sodium, nutrition panel, daily total
+word_count: 101
+---
+Use this calculation pattern for label questions: total sodium eaten = sodium per serving x number of servings consumed. If a bread label says 265 mg sodium per serving and the user eats 2 servings, total sodium is 530 mg. If the label gives sodium per 100 g, convert based on the weight eaten. The chatbot should show the calculation in one short line so users can understand it: "265 mg x 2 servings = 530 mg sodium." Then compare the result to the daily guide of about 2,000 mg sodium, making clear it is only part of the day's total.
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_LABEL_READING_SODIUM_COUNTING_003
+title: Point system for sodium awareness
+method_id: METHOD_LABEL_READING_SODIUM_COUNTING
+source: MOH_SALT_GUIDELINE | Guideline_for_healthcare_professionals.pdf | pages 33-34,38
+retrieval_keywords: point system, 200mg sodium, 1 point sodium, 10 points, 2000mg sodium
+word_count: 90
+---
+The MOH materials include a sodium point system where 200 mg sodium equals 1 sodium point, and the daily recommended intake of 2,000 mg sodium equals 10 points. EatWise.AI can use this as a user-friendly explanation method. Example: if a meal has about 600 mg sodium, it is about 3 points. If a packaged food has 400 mg sodium, it is about 2 points. Use the formula: sodium_points = sodium_mg / 200. The answer should remind users that the point system is an estimation tool, not a medical diagnosis.
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_LABEL_READING_SODIUM_COUNTING_004
+title: How to classify packaged food advice
+method_id: METHOD_LABEL_READING_SODIUM_COUNTING
+source: MOH_SALT_GUIDELINE | Guideline_for_healthcare_professionals.pdf | pages 16,33-34; DASH_OVERVIEW | WES10-DASH-OverviewGuide.pdf | pages 7-8
+retrieval_keywords: packaged food, classification, lower sodium alternative, portion, sodium points
+word_count: 99
+---
+When the user provides a nutrition label, EatWise.AI should avoid using only a binary yes/no. Use a three-part classification: sodium amount, portion realism, and better choice. Example response: "This item has 430 mg sodium per serving. If you eat one serving, that is about 2.15 sodium points. It can fit occasionally, but choose a lower-sodium alternative or reduce salty foods in the same meal." If the user eats multiple servings, multiply first before giving the advice. For hypertension users, the chatbot should emphasize lower sodium, smaller portions, and balancing the rest of the day.
+=== CHUNK END ===

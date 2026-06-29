@@ -1,0 +1,154 @@
+# RAG QA Seed Pair Method
+
+method_id: METHOD_RAG_QA_SEEDS
+description: Question-answer seed pairs for retrieval testing, embedding evaluation, and chatbot examples.
+project: EatWise.AI
+rag_status: canonical_knowledge
+intended_use: retrieval_augmented_generation_for_hypertension_diet_support
+language: English with Malaysian food terms
+medical_boundary: educational_and_lifestyle_support_only_not_diagnosis_or_medication_advice
+---
+
+=== CHUNK START ===
+chunk_id: METHOD_RAG_QA_SEEDS_001
+title: QA Seed 01: What is DASH?
+method_id: METHOD_RAG_QA_SEEDS
+source: DASH_OVERVIEW | WES10-DASH-OverviewGuide.pdf | pages 1
+retrieval_keywords: DASH definition, hypertension diet, QA seed, retrieval evaluation
+word_count: 43
+---
+Question: What is DASH?
+Answer: DASH means Dietary Approaches to Stop Hypertension. It is a flexible eating plan focused on vegetables, fruits, whole grains, low-fat dairy, fish, poultry, beans, nuts, and healthier oils while reducing sodium, saturated fat, sweets, and sugary drinks.
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_RAG_QA_SEEDS_002
+title: QA Seed 02: Can Malaysian food fit DASH?
+method_id: METHOD_RAG_QA_SEEDS
+source: DASH_OVERVIEW | WES10-DASH-OverviewGuide.pdf | pages 1,8; MOH_SALT_GUIDELINE | Guideline_for_healthcare_professionals.pdf | pages 5-6
+retrieval_keywords: Malaysian food DASH, local food hypertension, QA seed, retrieval evaluation
+word_count: 46
+---
+Question: Can Malaysian food fit DASH?
+Answer: Yes. The goal is not to ban local food but to improve the meal pattern. Add vegetables, choose lean protein, control rice/noodle portions, reduce salty sauces or kuah, avoid extra salt, and choose lower-sodium versions when possible.
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_RAG_QA_SEEDS_003
+title: QA Seed 03: How much salt per day is recommended?
+method_id: METHOD_RAG_QA_SEEDS
+source: MOH_SALT_GUIDELINE | Guideline_for_healthcare_professionals.pdf | pages 5-6,33; DASH_OVERVIEW | WES10-DASH-OverviewGuide.pdf | pages 8
+retrieval_keywords: salt limit, sodium limit, QA seed, retrieval evaluation
+word_count: 51
+---
+Question: How much salt per day is recommended?
+Answer: Use the Malaysian public-health guide: less than 5 g salt per day, which is about 2,000 mg sodium and less than one teaspoon of salt. Some DASH menus also show lower-sodium options such as 1,500 mg per day.
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_RAG_QA_SEEDS_004
+title: QA Seed 04: How do I reduce salt gradually?
+method_id: METHOD_RAG_QA_SEEDS
+source: MOH_SALT_GUIDELINE | Guideline_for_healthcare_professionals.pdf | pages 4
+retrieval_keywords: reduce salt gradually, QA seed, retrieval evaluation
+word_count: 49
+---
+Question: How do I reduce salt gradually?
+Answer: Reduce salt added during cooking little by little, cut down salty sauces such as soy sauce or stock cubes, avoid adding salt at the table, use herbs and spices for flavour, and try one meal a day with no added salt.
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_RAG_QA_SEEDS_005
+title: QA Seed 05: What is hidden salt?
+method_id: METHOD_RAG_QA_SEEDS
+source: MOH_SALT_GUIDELINE | Guideline_for_healthcare_professionals.pdf | pages 6,17-20
+retrieval_keywords: hidden salt, QA seed, retrieval evaluation
+word_count: 38
+---
+Question: What is hidden salt?
+Answer: Hidden salt is sodium already present in processed foods, sauces, condiments, snacks, canned foods, fast foods, and restaurant meals. It can be high even when you do not add table salt yourself.
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_RAG_QA_SEEDS_006
+title: QA Seed 06: How do I calculate sodium from a label?
+method_id: METHOD_RAG_QA_SEEDS
+source: MOH_SALT_GUIDELINE | Guideline_for_healthcare_professionals.pdf | pages 16
+retrieval_keywords: sodium calculation, nutrition label, QA seed, retrieval evaluation
+word_count: 32
+---
+Question: How do I calculate sodium from a label?
+Answer: Multiply sodium per serving by the number of servings eaten. Example: 265 mg sodium per serving x 2 servings = 530 mg sodium.
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_RAG_QA_SEEDS_007
+title: QA Seed 07: What is the sodium point system?
+method_id: METHOD_RAG_QA_SEEDS
+source: MOH_SALT_GUIDELINE | Guideline_for_healthcare_professionals.pdf | pages 33-34,38
+retrieval_keywords: sodium points, QA seed, retrieval evaluation
+word_count: 36
+---
+Question: What is the sodium point system?
+Answer: The MOH materials use 200 mg sodium as 1 sodium point. A daily guide of 2,000 mg sodium equals 10 points. Formula: sodium points = sodium mg / 200.
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_RAG_QA_SEEDS_008
+title: QA Seed 08: Is kicap a concern for hypertension?
+method_id: METHOD_RAG_QA_SEEDS
+source: MOH_SALT_GUIDELINE | Guideline_for_healthcare_professionals.pdf | pages 17-18
+retrieval_keywords: kicap, soy sauce hypertension, QA seed, retrieval evaluation
+word_count: 39
+---
+Question: Is kicap a concern for hypertension?
+Answer: Kicap or soy sauce can be a sodium-risk condiment. Use less, serve it on the side, choose lower-sodium versions when available, and avoid adding it again at the table.
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_RAG_QA_SEEDS_009
+title: QA Seed 09: What should I track in a food diary?
+method_id: METHOD_RAG_QA_SEEDS
+source: MOH_SALT_GUIDELINE | Guideline_for_healthcare_professionals.pdf | pages 21-27
+retrieval_keywords: food diary, 24 hour recall, QA seed, retrieval evaluation
+word_count: 37
+---
+Question: What should I track in a food diary?
+Answer: Track meal time, food source, food name, ingredients, sauces or gravy, portion size, and household measurements such as teaspoon, tablespoon, cup, bowl, ladle, packet, piece, or plate.
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_RAG_QA_SEEDS_010
+title: QA Seed 10: What are the main behaviour goals for salt reduction?
+method_id: METHOD_RAG_QA_SEEDS
+source: MOH_SALT_GUIDELINE | Guideline_for_healthcare_professionals.pdf | pages 4
+retrieval_keywords: behaviour goals, salt reduction, QA seed, retrieval evaluation
+word_count: 38
+---
+Question: What are the main behaviour goals for salt reduction?
+Answer: The three practical goals are: reduce salt and salty sauces during cooking and at the table, choose low-salt foods, and reduce meals eaten outside the home.
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_RAG_QA_SEEDS_011
+title: QA Seed 11: What if I ate one salty meal?
+method_id: METHOD_RAG_QA_SEEDS
+source: DASH_OVERVIEW | WES10-DASH-OverviewGuide.pdf | pages 8
+retrieval_keywords: salty meal recovery, QA seed, retrieval evaluation
+word_count: 46
+---
+Question: What if I ate one salty meal?
+Answer: One salty meal does not ruin everything. Return to DASH habits at the next meal, avoid extra salty sauces, choose vegetables and fruit, drink water, and keep your average intake over several days closer to your target.
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_RAG_QA_SEEDS_012
+title: QA Seed 12: Should EatWise change my blood pressure medication?
+method_id: METHOD_RAG_QA_SEEDS
+source: EATWISE_ENGINEERING | internal_generated_guidance | pages policy
+retrieval_keywords: medication safety, QA seed, retrieval evaluation
+word_count: 36
+---
+Question: Should EatWise change my blood pressure medication?
+Answer: No. EatWise.AI can support food and lifestyle choices, but it must not change, stop, or replace medication advice. Medication questions should be discussed with a clinician.
+=== CHUNK END ===

@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EatWise RAG Chunk Record",
+  "type": "object",
+  "required": [
+    "id",
+    "text",
+    "metadata"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Stable chunk identifier."
+    },
+    "text": {
+      "type": "string",
+      "description": "Atomic retrieval passage."
+    },
+    "metadata": {
+      "type": "object",
+      "required": [
+        "chunk_id",
+        "method_id",
+        "title",
+        "source_files",
+        "retrieval_keywords",
+        "safety_tier"
+      ],
+      "properties": {
+        "chunk_id": {
+          "type": "string"
+        },
+        "method_id": {
+          "type": "string"
+        },
+        "method_name": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "source_files": {
+          "type": "array"
+        },
+        "retrieval_keywords": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "language": {
+          "type": "string"
+        },
+        "audience": {
+          "type": "string"
+        },
+        "safety_tier": {
+          "type": "string"
+        },
+        "word_count": {
+          "type": "integer"
+        },
+        "content_hash": {
+          "type": "string"
+        },
+        "created_utc": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

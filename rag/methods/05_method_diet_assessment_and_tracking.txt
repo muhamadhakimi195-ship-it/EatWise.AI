@@ -1,0 +1,65 @@
+# Diet Assessment and Tracking Method
+
+method_id: METHOD_DIET_ASSESSMENT_TRACKING
+description: How to collect user diet data for personalized RAG recommendations.
+project: EatWise.AI
+rag_status: canonical_knowledge
+intended_use: retrieval_augmented_generation_for_hypertension_diet_support
+language: English with Malaysian food terms
+medical_boundary: educational_and_lifestyle_support_only_not_diagnosis_or_medication_advice
+---
+
+=== CHUNK START ===
+chunk_id: METHOD_DIET_ASSESSMENT_TRACKING_001
+title: KAP assessment for salt behavior
+method_id: METHOD_DIET_ASSESSMENT_TRACKING
+source: MOH_SALT_GUIDELINE | Guideline_for_healthcare_professionals.pdf | pages 2,14-16
+retrieval_keywords: KAP, knowledge attitude practice, salt questionnaire, soy sauce at table, onboarding
+word_count: 106
+---
+The MOH guideline recommends understanding knowledge, attitudes, and practices related to salt intake. For EatWise.AI, this becomes an onboarding or follow-up assessment: ask whether the user adds salt at the table, adds soy sauce at the table, uses salt in home cooking, knows the recommended salt limit, believes high salt can cause health problems, reads sodium labels, avoids processed foods, buys low-salt alternatives, avoids eating out, or uses spices instead of salt. Use these answers to personalize behaviour nudges. For example, a user who often adds soy sauce needs condiment-reduction tips, while a user who eats out often needs restaurant-ordering strategies.
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_DIET_ASSESSMENT_TRACKING_002
+title: 24-hour diet recall method
+method_id: METHOD_DIET_ASSESSMENT_TRACKING
+source: MOH_SALT_GUIDELINE | Guideline_for_healthcare_professionals.pdf | pages 2,21-27
+retrieval_keywords: 24-hour recall, food diary, portion size, meal tracking, sauce, gravy
+word_count: 98
+---
+A 24-hour diet recall asks the user to describe all foods and drinks consumed in the previous day and estimate quantities. In EatWise.AI, this can be implemented as a chatbot flow: breakfast, morning snack, lunch, afternoon snack, dinner, supper, drinks, sauces, gravy, condiments, and snacks. Ask where the food came from, such as home-prepared, restaurant, stall, cafeteria, fast food, ceremony, or other. The goal is not perfect measurement; it is to identify sodium sources and provide practical feedback. The app should capture portion terms like teaspoon, tablespoon, cup, bowl, ladle, piece, plate, packet, and serving.
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_DIET_ASSESSMENT_TRACKING_003
+title: Food diary fields for structured input
+method_id: METHOD_DIET_ASSESSMENT_TRACKING
+source: MOH_SALT_GUIDELINE | Guideline_for_healthcare_professionals.pdf | pages 23-27
+retrieval_keywords: food diary fields, meal slots, household measurement, kicap, sambal, structured data
+word_count: 82
+---
+The MOH food diary template can be converted into structured EatWise.AI fields. Recommended fields are: meal_time, meal_slot, food_source, food_name, ingredients, sauce_or_gravy_details, household_measurement, portion_quantity, day_type, and notes. Meal slots should include breakfast, morning tea, lunch, afternoon tea, dinner, and supper. The app should explicitly ask users to include sauces and gravy because these can drive sodium. Example prompt: "For your lunch, tell me the food, where you bought or cooked it, and any sauce/gravy such as kicap, sambal, soup, or curry."
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_DIET_ASSESSMENT_TRACKING_004
+title: Food Frequency Questionnaire use in EatWise.AI
+method_id: METHOD_DIET_ASSESSMENT_TRACKING
+source: MOH_SALT_GUIDELINE | Guideline_for_healthcare_professionals.pdf | pages 17-20
+retrieval_keywords: FFQ, food frequency, weekly screener, frequency of intake, serving size
+word_count: 86
+---
+The MOH Food Frequency Questionnaire lists foods by frequency of intake, quantity consumed, and serving size. EatWise.AI can adapt this as a weekly sodium-risk screener. Ask how often the user consumes high-sodium categories such as salty sauces, snacks, fast food, instant noodles, canned foods, salted fish, anchovies, processed meats, roti canai, murtabak, prawn fritter, nasi lemak, fried rice, noodle dishes, and canned sardines. Use frequency to prioritize recommendations. A food eaten daily deserves a stronger intervention than a food eaten once a month.
+=== CHUNK END ===
+
+=== CHUNK START ===
+chunk_id: METHOD_DIET_ASSESSMENT_TRACKING_005
+title: 24-hour urinary sodium as gold standard
+method_id: METHOD_DIET_ASSESSMENT_TRACKING
+source: MOH_SALT_GUIDELINE | Guideline_for_healthcare_professionals.pdf | pages 2
+retrieval_keywords: 24-hour urinary sodium, gold standard, measurement accuracy, clinical measurement
+word_count: 101
+---
+For evaluation knowledge, the MOH guideline describes 24-hour urinary sodium analysis as the gold standard for measuring salt intake because most sodium consumed from the diet is excreted through urine. EatWise.AI should not claim it can directly measure sodium intake with the same accuracy from text or image input. The app can estimate likely sodium exposure and guide behaviour, but laboratory or clinical measurement is different. If a user asks for exact sodium status, the chatbot should explain that exact assessment requires proper clinical or research measurement, while the app can help track meals and reduce high-sodium choices.
+=== CHUNK END ===
