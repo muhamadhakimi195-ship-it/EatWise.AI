@@ -44,7 +44,7 @@ The ViT evaluation split was used during development. The reported accuracy shou
 
 ## Run locally (development only)
 
-Python 3.11 or 3.12 and PostgreSQL recommended. From the repository root:
+Python 3.11 or 3.12 and PostgreSQL recommended. The portable setup below is implemented in the [portfolio-readiness pull request #1](https://github.com/muhamadhakimi195-ship-it/EatWise.AI/pull/1); if it is not merged yet, use that branch for the setup instructions. The default branch may still contain older local-path configuration. From the repository root:
 
 ```bash
 python -m venv .venv
