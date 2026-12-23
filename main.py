@@ -30,6 +30,8 @@ import pandas as pd
 
 # --- VLM MODEL IMPORTS ---
 from transformers import pipeline as hf_pipeline
+import torch
+from pathlib import Path
 from PIL import Image
 import io
 
@@ -100,10 +102,14 @@ food_pipe = None
 def load_food_model():
     global food_pipe
     try:
+        default_model = Path(__file__).resolve().parent / "vit-myfood-v2-final"
+        model_dir = Path(os.getenv("FOOD_MODEL_PATH", str(default_model))).expanduser()
+        if not model_dir.is_dir():
+            raise FileNotFoundError("Set FOOD_MODEL_PATH to the local trained ViT checkpoint directory.")
         food_pipe = hf_pipeline(
             "image-classification",
-            model=r"C:\Users\User\source\repos\EatWise.AI mark2\vit-myfood-v2-final",
-            device=0
+            model=str(model_dir),
+            device=0 if torch.cuda.is_available() else -1
         )
         print("✅ Food recognition model loaded")
     except Exception as e:
